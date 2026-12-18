@@ -10,10 +10,10 @@ for t in talabalar:
 
 print("Eng yuqori:", eng[0])
 
-# print(sum(talabalar) / len(talabalar))
+print(sum(talabalar) / 3)
 
-ortacha = (talabalar[0][1] + talabalar[1][1] + talabalar[2][1]) / 3
+# ortacha = (talabalar[0][1] + talabalar[1][1] + talabalar[2][1]) / 3
 
 print(f"Ortacha ball: {ortacha:.2f}")
 
-print("Yaxlitlangan qiymat: ", round(ortacha))
+# print("Yaxlitlangan qiymat: ", round(ortacha))

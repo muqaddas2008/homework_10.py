@@ -1,0 +1,5 @@
+t=(10,4,8,1)
+print(min(t))
+print(max(t))
+print(min(t)+max(t))
+print(sorted(t))

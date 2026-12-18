@@ -1,0 +1,8 @@
+gap = "Coding is irritating!"
+
+sozlar = gap.split()
+print(sozlar)
+print(len(sozlar))
+
+print(" " .join(sozlar))
+print(" - " .join(sozlar[::-1]))
